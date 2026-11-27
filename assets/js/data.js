@@ -128,14 +128,19 @@ window.PORTFOLIO_DATA = {
       },
       screens: [
         {
-          src: "assets/images/projects/radarpecas-1.svg",
-          alt: "RadarPeças - Busca Geoespacial e Mapa de Oficinas",
-          caption: { pt: "Busca Geoespacial & Mapa com PostGIS", en: "Geospatial Search & Map with PostGIS" }
+          src: "assets/images/RadarPeçasTelaInicial.png",
+          alt: "RadarPeças - Tela Inicial com Mapa Leaflet e Lojas Próximas",
+          caption: { pt: "Explorar Lojas & Mapa Geoespacial (Leaflet)", en: "Explore Shops & Geospatial Map (Leaflet)" }
         },
         {
-          src: "assets/images/projects/radarpecas-2.svg",
-          alt: "RadarPeças - Catálogo e Verificação de Compatibilidade",
-          caption: { pt: "Catálogo & Compatibilidade Técnica por Modelo", en: "Catalog & Technical Compatibility by Model" }
+          src: "assets/images/RadarPeçasVerOfertas.png",
+          alt: "RadarPeças - Ofertas e Peças Compatíveis em Promoção",
+          caption: { pt: "Ofertas & Filtro de Compatibilidade Técnica", en: "Deals & Technical Compatibility Filter" }
+        },
+        {
+          src: "assets/images/RadarPeçasGaragemVirtual.png",
+          alt: "RadarPeças - Minha Garagem Virtual e Recomendações por Moto",
+          caption: { pt: "Minha Garagem Virtual & Peças Recomendadas", en: "Virtual Garage & Recommended Parts" }
         }
       ],
       highlights: {
@@ -172,14 +177,14 @@ window.PORTFOLIO_DATA = {
       },
       screens: [
         {
-          src: "assets/images/projects/organizae-1.svg",
-          alt: "OrganizAE - Dashboard Analítico com Fluxo de Caixa",
-          caption: { pt: "Dashboard Analítico & Gráficos com Recharts", en: "Analytics Dashboard & Charts with Recharts" }
+          src: "assets/images/OrganizAEDashBoard.png",
+          alt: "OrganizAE - Dashboard Financeiro Visão Geral",
+          caption: { pt: "Dashboard Financeiro: Despesas, Renda & Economia", en: "Financial Dashboard: Expenses, Income & Savings" }
         },
         {
-          src: "assets/images/projects/organizae-2.svg",
-          alt: "OrganizAE - Módulo OCR com Google Gemini",
-          caption: { pt: "Extração Inteligente de Notas Fiscais com Gemini IA", en: "Smart Receipt Extraction with Gemini AI" }
+          src: "assets/images/OrganizAEMercado.png",
+          alt: "OrganizAE - Módulo Mercado e Leitura de Nota Fiscal com IA",
+          caption: { pt: "Módulo Mercado & Leitura de Nota Fiscal (IA)", en: "Grocery Module & AI Receipt Scanner" }
         }
       ],
       highlights: {
@@ -216,14 +221,14 @@ window.PORTFOLIO_DATA = {
       },
       screens: [
         {
-          src: "assets/images/projects/borala-1.svg",
-          alt: "BoraLá - Painel do Gestor e Lista de Participantes",
-          caption: { pt: "Painel do Gestor & Controle de Inscrições", en: "Manager Dashboard & Registration Control" }
+          src: "assets/images/BoraLaGerenciarEvento.png",
+          alt: "BoraLá - Painel Gerenciar Evento e Subeventos",
+          caption: { pt: "Gestão de Evento, Frequência & Subeventos", en: "Event, Attendance & Subevent Management" }
         },
         {
-          src: "assets/images/projects/borala-2.svg",
-          alt: "BoraLá - Credenciamento com QR Code Seguro LGPD",
-          caption: { pt: "Credenciamento Rápido & Crachás com QR Code LGPD", en: "Fast Accreditation & Badges with Secure QR Code" }
+          src: "assets/images/BoraLaCracha.png",
+          alt: "BoraLá - Emissão de Crachá e Simulação de Impressão",
+          caption: { pt: "Emissão de Crachás & Simulação de Impressão 1:1", en: "Badge Issuance & 1:1 Print Preview" }
         }
       ],
       highlights: {
@@ -260,14 +265,14 @@ window.PORTFOLIO_DATA = {
       },
       screens: [
         {
-          src: "assets/images/projects/desapegauto-1.svg",
-          alt: "DesapegAuto - Catálogo de Veículos e Filtros",
-          caption: { pt: "Portal Comercial & Catálogo de Veículos (MVC)", en: "Commercial Portal & Vehicle Catalog (MVC)" }
+          src: "assets/images/DesapegAuto.png",
+          alt: "DesapegAuto - Página Inicial do Marketplace de Veículos",
+          caption: { pt: "Marketplace de Veículos & Página Inicial", en: "Vehicle Marketplace & Home Page" }
         },
         {
-          src: "assets/images/projects/desapegauto-2.svg",
-          alt: "DesapegAuto - Arquitetura Hexagonal e Benchmark",
-          caption: { pt: "Arquitetura Hexagonal & Benchmark REST vs GraphQL", en: "Hexagonal Architecture & REST vs GraphQL Benchmark" }
+          src: "assets/images/DesapegAutoPesquisa.png",
+          alt: "DesapegAuto - Pesquisa Avançada e Filtros de Veículos",
+          caption: { pt: "Pesquisa Avançada & Filtros Dinâmicos", en: "Advanced Search & Dynamic Filters" }
         }
       ],
       highlights: {
@@ -349,14 +354,9 @@ window.PORTFOLIO_DATA = {
       },
       screens: [
         {
-          src: "assets/images/projects/gobiraba-1.svg",
-          alt: "GobirabaSystem - Controle de Estoque e Tabela",
-          caption: { pt: "Gestão de Estoque & Alertas de Reposição", en: "Inventory Management & Restock Alerts" }
-        },
-        {
-          src: "assets/images/projects/gobiraba-2.svg",
-          alt: "GobirabaSystem - Relatórios Financeiros e Lucro",
-          caption: { pt: "Relatório de Vendas e Margem de Lucro em Tempo Real", en: "Sales & Profit Margin Reports in Real Time" }
+          src: "assets/images/GobirabaSystemRegistros.png",
+          alt: "GobirabaSystem - Registros de Entrada e Saída de Estoque",
+          caption: { pt: "Registros de Entradas & Vendas em Tempo Real", en: "Real-Time Stock Inflow & Sales Records" }
         }
       ],
       highlights: {
